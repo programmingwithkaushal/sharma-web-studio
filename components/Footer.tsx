@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { siteConfig } from "@/site.config";
 import { ArrowUp, MapPin, Mail, Phone, MessageCircle } from "lucide-react";
+import QbiroLogo from "@/components/QbiroLogo";
 
 export default function Footer() {
   const [istTime, setIstTime] = useState("");
@@ -37,13 +38,8 @@ export default function Footer() {
         {/* Top Studio Identity & Live Clock Banner */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-16 border-b border-white/10">
           <div>
-            <div className="flex items-center gap-3 mb-2">
-              <span className="font-display font-black text-2xl sm:text-3xl tracking-tight uppercase">
-                SHARMA WEB STUDIO
-              </span>
-              <span className="px-2.5 py-0.5 rounded-none bg-white/[0.05] border border-white/10 text-[9px] font-mono uppercase tracking-widest text-[#C5F36A]">
-                [ Obscura Digital Atelier ]
-              </span>
+            <div className="mb-4">
+              <QbiroLogo size="lg" showSubtext={false} />
             </div>
             <p className="text-sm text-[#A5A5A0] max-w-md font-normal leading-relaxed">
               Founded by <strong className="text-[#F5F4F0]">Kaushal Sharma</strong> &amp;{" "}
@@ -171,7 +167,7 @@ export default function Footer() {
         {/* Bottom Attribution & Legal */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-[#A5A5A0]">
           <div>
-            &copy; {currentYear} Sharma Web Studio. All rights reserved.
+            &copy; {currentYear} QBIRO. All rights reserved.
           </div>
           <div>
             Engineered by <strong className="text-[#F5F4F0]">Kaushal Sharma</strong> &amp;{" "}

@@ -5,6 +5,7 @@ import { siteConfig } from "@/site.config";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { useTheme } from "@/components/ThemeProvider";
+import QbiroLogo from "@/components/QbiroLogo";
 
 export default function LusionHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -52,26 +53,19 @@ export default function LusionHeader() {
   }, [soundActive, theme]);
 
   const whatsappMessage = encodeURIComponent(
-    "Hi Kaushal & Akhilesh! I want to consult on an ambitious website for my business with Sharma Web Studio."
+    "Hi Kaushal & Akhilesh! I want to consult on an ambitious website for my business with QBIRO."
   );
 
   return (
     <>
       <header className="fixed top-0 left-0 right-0 z-40 px-6 sm:px-12 py-6 sm:py-7 flex items-center justify-between pointer-events-none">
-        {/* Left: Minimal Studio Wordmark */}
+        {/* Left: Minimal Studio Wordmark & Q Monogram */}
         <a
           href="#"
           className="pointer-events-auto flex items-center gap-3 group"
-          data-cursor="STUDIO"
+          data-cursor="QBIRO"
         >
-          <div className="flex flex-col">
-            <span className="font-display font-black text-xl sm:text-2xl tracking-tight text-[#101112] dark:text-[#F5F4F0] uppercase select-none group-hover:text-[#101112] dark:group-hover:text-[#C5F36A] transition-colors">
-              SHARMA WEB STUDIO
-            </span>
-            <span className="font-mono text-[9px] text-[#646669] dark:text-[#A5A5A0] tracking-widest uppercase">
-              Obscura Digital Atelier • Kaushal &amp; Akhilesh
-            </span>
-          </div>
+          <QbiroLogo size="md" />
         </a>
 
         {/* Right: Theme Toggle + Sound Wave + Let's Talk Magnetic Pill + Menu */}
@@ -144,7 +138,7 @@ export default function LusionHeader() {
           >
             <div className="flex items-center justify-between">
               <span className="font-mono text-xs text-[#646669] dark:text-[#A5A5A0] tracking-widest uppercase">
-                Studio Directory // Obscura Atelier
+                Studio Directory // QBIRO Digital Atelier
               </span>
               <button
                 onClick={() => setMenuOpen(false)}

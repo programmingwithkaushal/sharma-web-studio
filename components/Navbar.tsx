@@ -47,14 +47,14 @@ export default function Navbar() {
             <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-cyan-400 via-blue-600 to-amber-400 p-[1.5px] transition-transform duration-300 group-hover:scale-105">
               <div className="w-full h-full bg-[#05070d] rounded-full flex items-center justify-center">
                 <span className="font-display font-black text-xs text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-white to-amber-200">
-                  SW
+                  Q
                 </span>
               </div>
             </div>
             <div className="flex flex-col">
               <div className="flex items-center gap-2">
                 <span className="font-display font-bold text-sm tracking-tight text-white group-hover:text-cyan-300 transition-colors">
-                  Sharma Web Studio
+                  QBIRO
                 </span>
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
               </div>

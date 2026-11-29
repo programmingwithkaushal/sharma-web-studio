@@ -23,10 +23,10 @@ export interface PricingPlan {
 }
 
 export const siteConfig = {
-  name: "Sharma Web Studio",
+  name: "QBIRO",
   tagline: "We Don't Just Build Websites. We Build Digital Advantages.",
   description:
-    "Founded by Kaushal Sharma & Akhilesh Sharma. High-performance websites, immersive experiences and intelligent digital solutions for businesses ready to grow.",
+    "QBIRO — Founded by Kaushal Sharma & Akhilesh Sharma. High-performance websites, immersive experiences and intelligent digital solutions for businesses ready to grow.",
   url: "https://sharma-web-studio.vercel.app",
   contact: {
     phone: "+91 9389463924",

@@ -48,7 +48,7 @@ export default function StudioIntro() {
             </h2>
           </div>
           <p className="font-mono text-xs text-[#A5A5A0] max-w-sm uppercase tracking-wider">
-            Sharma Web Studio is an independent creative technology practice founded by Kaushal Sharma &amp; Akhilesh Sharma.
+            QBIRO is an independent creative technology practice founded by Kaushal Sharma &amp; Akhilesh Sharma.
           </p>
         </div>
 

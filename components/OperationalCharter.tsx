@@ -43,7 +43,7 @@ export default function OperationalCharter() {
             Our Studio Operational Charter
           </h2>
           <p className="mt-4 text-sm sm:text-base text-[#A5A5A0] leading-relaxed font-normal">
-            The 3 non-negotiable operational principles that govern every client partnership at Sharma Web Studio.
+            The 3 non-negotiable operational principles that govern every client partnership at QBIRO.
           </p>
         </div>
 

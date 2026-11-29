@@ -1,7 +1,7 @@
-# 🚀 Sharma Web Studio — Official Startup Agency Website
+# 🚀 QBIRO — Official Digital Atelier Website
 **Founded by Kaushal Sharma & Akhilesh Sharma**
 
-> Modern, high-performance web agency website built specifically to help local businesses (clinics, restaurants, shops, coaching academies, contractors) get discovered on Google, attract walk-in clients, and receive direct WhatsApp leads.
+> Modern, high-performance creative technology agency website engineered by QBIRO. Built to help ambitious businesses and local leaders get discovered on Google, attract high-value clients, and receive direct WhatsApp leads.
 
 ---
 

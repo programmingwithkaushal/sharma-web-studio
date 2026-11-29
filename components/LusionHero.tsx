@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 
 export default function LusionHero() {
   const whatsappMessage = encodeURIComponent(
-    "Hi Kaushal & Akhilesh! I saw the Obscura Atelier experience on Sharma Web Studio and would like to start a project for my business."
+    "Hi Kaushal & Akhilesh! I saw the Obscura Atelier experience on QBIRO and would like to start a project for my business."
   );
 
   return (

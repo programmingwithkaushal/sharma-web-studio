@@ -59,7 +59,7 @@ export default function ContactSection() {
     setIsSubmitting(true);
 
     const dispatchMessage = encodeURIComponent(
-      `New Consultation Request from Sharma Web Studio Website:\n\n` +
+      `New Consultation Request from QBIRO Website:\n\n` +
         `• Name: ${formData.fullName.trim()}\n` +
         `• Phone/WhatsApp: ${formData.phone.trim()}\n` +
         `• Business: ${formData.businessName.trim()}\n` +

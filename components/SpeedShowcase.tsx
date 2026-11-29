@@ -68,12 +68,12 @@ export default function SpeedShowcase() {
             </div>
           </div>
 
-          {/* Sharma Web Studio Custom Architecture */}
+          {/* QBIRO Custom Architecture */}
           <div className="p-8 sm:p-10 rounded-none bg-[#191B1D] border border-[#C5F36A]/40 fast-ease relative overflow-hidden shadow-2xl">
             <div className="flex items-center justify-between mb-6 pb-4 border-b border-white/10 relative z-10">
               <div className="flex items-center gap-2 text-[#C5F36A] font-mono text-xs uppercase font-semibold">
                 <Zap className="w-4 h-4" />
-                <span>Sharma Web Studio Engineering</span>
+                <span>QBIRO Custom Engineering</span>
               </div>
               <span className="font-mono text-xs text-[#C5F36A] px-2 py-0.5 rounded-none bg-[#C5F36A]/10 border border-[#C5F36A]/30">
                 Next.js 15

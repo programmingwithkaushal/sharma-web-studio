@@ -131,7 +131,7 @@ export default function Hero() {
           className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-cyan-300 text-xs font-semibold mb-6 backdrop-blur-xl shadow-lg"
         >
           <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
-          <span>Sharma Web Studio • Co-Founded by Kaushal Sharma & Akhilesh Sharma</span>
+          <span>QBIRO • Co-Founded by Kaushal Sharma & Akhilesh Sharma</span>
         </motion.div>
 
         {/* Center Stage Headline */}
