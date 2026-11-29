@@ -43,8 +43,8 @@ export default function Footer() {
             </div>
             <p className="text-sm text-[#A5A5A0] max-w-md font-normal leading-relaxed">
               Founded by <strong className="text-[#F5F4F0]">Kaushal Sharma</strong> &amp;{" "}
-              <strong className="text-[#F5F4F0]">Akhilesh Sharma</strong>. We engineer high-performance web applications,
-              bespoke digital experiences, and local search systems for ambitious businesses.
+              <strong className="text-[#F5F4F0]">Akhilesh Sharma</strong>. Quality Business Innovation &amp; Reach Online.
+              Hum local aur growing businesses ko ek modern website aur online pehchan dekar unki reach badhate hain.
             </p>
           </div>
 
@@ -100,18 +100,28 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 3: Industry Prototypes */}
+          {/* Column 3: Verified Work & Prototypes */}
           <div>
-            <h4 className="font-mono text-xs uppercase tracking-widest text-[#A5A5A0] mb-4">
-              Industry Prototypes
+            <h4 className="font-mono text-xs uppercase tracking-widest text-[#C5F36A] mb-4">
+              Verified Work &amp; Prototypes
             </h4>
             <ul className="space-y-2.5 text-xs sm:text-sm text-slate-300">
+              <li>
+                <a
+                  href="https://brandedsurplusmens.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#C5F36A] hover:underline flex items-center gap-1.5"
+                >
+                  <span className="w-1.5 h-1.5 bg-[#C5F36A] rounded-full animate-pulse" />
+                  <span>Branded Surplus Mens ↗</span>
+                </a>
+              </li>
               <li>Specialty Medical Clinics</li>
               <li>Fine Dining &amp; Cafes</li>
               <li>Luxury Fashion &amp; Boutiques</li>
               <li>IIT-JEE &amp; NEET Academies</li>
               <li>Architects &amp; Contractors</li>
-              <li>Professional Service Firms</li>
             </ul>
           </div>
 

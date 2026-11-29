@@ -24,9 +24,34 @@ export interface PricingPlan {
 
 export const siteConfig = {
   name: "QBIRO",
-  tagline: "We Don't Just Build Websites. We Build Digital Advantages.",
+  fullName: "Quality Business Innovation & Reach Online",
+  tagline: "Quality Business Innovation & Reach Online",
+  missionStatement:
+    "QBIRO ka matlab hai Quality Business Innovation & Reach Online. Hum local aur growing businesses ko ek modern website aur online pehchan dekar unki reach badhate hain.",
+  meaning: {
+    acronym: "Quality Business Innovation & Reach Online",
+    hindi:
+      "QBIRO ka matlab hai Quality Business Innovation & Reach Online. Hum local aur growing businesses ko ek modern website aur online pehchan dekar unki reach badhate hain.",
+    breakdown: [
+      { letter: "Q", word: "Quality", desc: "World-class engineering & bespoke design standard" },
+      { letter: "B", word: "Business", desc: "Revenue & client conversion-focused architectures" },
+      { letter: "I", word: "Innovation", desc: "Modern Next.js 15, Three.js & interactive advantages" },
+      { letter: "R", word: "Reach", desc: "Dominant Google Local SEO & customer reach expansion" },
+      { letter: "O", word: "Online", desc: "24/7 owned digital authority and high-trust storefronts" },
+    ],
+  },
+  verifiedWork: [
+    {
+      id: "branded-surplus-mens",
+      name: "Branded Surplus Mens",
+      founder: "Azeem Hussain",
+      url: "https://brandedsurplusmens.com/",
+      niche: "E-Commerce & Men's Fashion / Watches",
+      deliverables: ["E-Commerce Storefront", "Dynamic Catalog Engine", "Trending Collections", "Mobile Checkout"],
+    },
+  ],
   description:
-    "QBIRO — Founded by Kaushal Sharma & Akhilesh Sharma. High-performance websites, immersive experiences and intelligent digital solutions for businesses ready to grow.",
+    "QBIRO — Quality Business Innovation & Reach Online. Founded by Kaushal Sharma & Akhilesh Sharma. Hum local aur growing businesses ko ek modern website aur online pehchan dekar unki reach badhate hain.",
   url: "https://sharma-web-studio.vercel.app",
   contact: {
     phone: "+91 9389463924",

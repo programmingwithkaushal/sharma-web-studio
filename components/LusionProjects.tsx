@@ -10,11 +10,36 @@ export default function LusionProjects() {
 
   const projects = [
     {
-      id: "clinic",
+      id: "branded-surplus-mens",
       number: "01",
+      title: "Branded Surplus Mens",
+      niche: "E-Commerce & Men's Fashion",
+      status: "Verified Live Production Client",
+      isLive: true,
+      liveUrl: "https://brandedsurplusmens.com/",
+      founder: "Azeem Hussain",
+      description:
+        "Full-scale production e-commerce storefront engineered for founder Azeem Hussain. Featuring trending watches, curated surplus apparel catalogs, mobile-optimized shopping cart, and direct buyer conversion funnels.",
+      deliverables: ["Live E-Commerce Platform", "Curated Collections Engine", "Instant Shopping Cart", "Founder Azeem Hussain Verified"],
+      stack: "Live Production • E-Commerce Catalog • Fast Mobile UI",
+      color: "#0c1524",
+      accent: "#38bdf8",
+      cta: "Inquire for E-Commerce Store",
+      previewData: {
+        heading: "Curated Men's Apparel & Trending Watches",
+        badge: "Verified Live Client • Azeem Hussain",
+        features: ["Live Production: brandedsurplusmens.com", "Client Founder: Azeem Hussain", "High-Converting Mobile Storefront"],
+      },
+    },
+    {
+      id: "clinic",
+      number: "02",
       title: "Dr. Sharma Specialty Clinic",
       niche: "Healthcare & Surgical OPD",
       status: "Studio Prototype Architecture",
+      isLive: false,
+      liveUrl: null,
+      founder: null,
       description:
         "Engineered for multi-specialty practices needing direct patient appointment triage, OPD doctor schedules, Google Maps directions, and 1-click WhatsApp patient confirmations.",
       deliverables: ["Appointment Triage", "OPD Timetable", "Google Maps Schema", "Laser Treatment Catalog"],
@@ -30,10 +55,13 @@ export default function LusionProjects() {
     },
     {
       id: "restaurant",
-      number: "02",
+      number: "03",
       title: "Royal Spice Tandoor & Lounge",
       niche: "Culinary & Fine Dining",
       status: "Studio Prototype Architecture",
+      isLive: false,
+      liveUrl: null,
+      founder: null,
       description:
         "Designed to liberate local restaurants from predatory 30% Swiggy and Zomato commissions through visual digital photo menus, direct WhatsApp table reservations, and party orders.",
       deliverables: ["Visual Photo Menu", "Direct WhatsApp Orders", "Table Reservation Funnel", "Event Booking"],
@@ -49,10 +77,13 @@ export default function LusionProjects() {
     },
     {
       id: "boutique",
-      number: "03",
+      number: "04",
       title: "Elegance Festive & Bridal Studio",
       niche: "Luxury Retail & Boutique",
       status: "Studio Prototype Architecture",
+      isLive: false,
+      liveUrl: null,
+      founder: null,
       description:
         "Transforms high-end boutiques and bridal shops into a 24/7 interactive lookbook with category filtering, bridal appointment scheduling, and real-time stock inquiries.",
       deliverables: ["Editorial Lookbook", "Bridal Appointment Engine", "WhatsApp Product Inquiries", "High-Res Gallery"],
@@ -68,10 +99,13 @@ export default function LusionProjects() {
     },
     {
       id: "academy",
-      number: "04",
+      number: "05",
       title: "Target IIT-JEE & Medical Academy",
       niche: "Education & Coaching",
       status: "Studio Prototype Architecture",
+      isLive: false,
+      liveUrl: null,
+      founder: null,
       description:
         "Builds immediate parental trust for competitive institutes with verified topper galleries, downloadable syllabus previews, fee structures, and free demo class enrollments.",
       deliverables: ["Topper Wall of Fame", "Demo Class Registration", "Downloadable Syllabus", "Batch Timetables"],
@@ -87,10 +121,13 @@ export default function LusionProjects() {
     },
     {
       id: "interiors",
-      number: "05",
+      number: "06",
       title: "Sharma Modular & Interiors",
       niche: "Architecture & Home Trade",
       status: "Studio Prototype Architecture",
+      isLive: false,
+      liveUrl: null,
+      founder: null,
       description:
         "A heavy-duty architectural showcase for contractors, modular kitchen builders, and interior designers with before/after project sliders and on-site inspection requests.",
       deliverables: ["Before/After Sliders", "Material Specification", "Cost Estimator", "On-Site Inspection Form"],
@@ -117,20 +154,20 @@ export default function LusionProjects() {
             <div className="flex items-center gap-2 mb-3">
               <span className="w-1.5 h-1.5 bg-[#C5F36A]" />
               <span className="font-mono text-xs uppercase tracking-widest text-[#C5F36A]">
-                Section 04 // Selected Work &amp; Prototypes
+                Section 04 // Proven Client Work &amp; Prototypes
               </span>
             </div>
             <h2 className="font-display font-extrabold text-3xl sm:text-5xl text-[#F5F4F0] tracking-tight uppercase">
-              Bespoke Digital Prototypes
+              Proven Work &amp; Architectures
             </h2>
           </div>
           <p className="font-mono text-xs text-[#A5A5A0] max-w-sm uppercase tracking-wider">
-            Engineered models for high-impact local industries. Honestly documented as studio architecture prototypes.
+            Real live production client work alongside bespoke high-impact industry architectures. Transparently documented with verifiable client links.
           </p>
         </div>
 
         {/* Project Selector Tabs */}
-        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 p-1.5 rounded-none bg-[#191B1D] border border-white/10 mb-12">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 p-1.5 rounded-none bg-[#191B1D] border border-white/10 mb-12">
           {projects.map((proj, idx) => (
             <button
               key={proj.id}
@@ -141,8 +178,13 @@ export default function LusionProjects() {
                   : "text-[#A5A5A0] hover:text-[#F5F4F0] hover:bg-white/[0.03]"
               }`}
             >
-              <div className="font-mono text-[10px] text-[#A5A5A0] mb-1">
-                [{proj.number}]
+              <div className="flex items-center justify-between mb-1">
+                <span className="font-mono text-[10px] text-[#A5A5A0]">
+                  [{proj.number}]
+                </span>
+                {proj.isLive && (
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#C5F36A] animate-pulse" />
+                )}
               </div>
               <div className="font-display font-bold text-xs sm:text-sm truncate">
                 {proj.title}
@@ -165,9 +207,18 @@ export default function LusionProjects() {
               <div className="flex items-center gap-3">
                 <span className="w-2 h-2" style={{ backgroundColor: current.accent }} />
                 <span className="text-[#F5F4F0] font-semibold uppercase">{current.niche}</span>
-                <span className="px-2 py-0.5 rounded-none bg-white/[0.05] border border-white/10 text-[10px] text-[#A5A5A0]">
+                <span className={`px-2 py-0.5 rounded-none border text-[10px] ${
+                  current.isLive 
+                    ? "bg-[#C5F36A]/10 border-[#C5F36A]/30 text-[#C5F36A] font-semibold"
+                    : "bg-white/[0.05] border-white/10 text-[#A5A5A0]"
+                }`}>
                   {current.status}
                 </span>
+                {current.founder && (
+                  <span className="text-[10px] text-[#F5F4F0]/70 hidden md:inline">
+                    Client: <strong className="text-white">{current.founder}</strong>
+                  </span>
+                )}
               </div>
               <div className="text-[#A5A5A0] text-[11px] hidden sm:block">
                 {current.stack}
@@ -176,6 +227,18 @@ export default function LusionProjects() {
 
             <div className="p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
+                <div className="flex items-center gap-2 mb-2">
+                  {current.isLive && (
+                    <span className="px-2 py-0.5 rounded-none bg-[#C5F36A] text-[#101112] font-mono font-bold text-[10px] uppercase tracking-wider">
+                      Live Client
+                    </span>
+                  )}
+                  {current.founder && (
+                    <span className="font-mono text-xs text-[#C5F36A]">
+                      Founder: {current.founder}
+                    </span>
+                  )}
+                </div>
                 <h3 className="font-display font-black text-2xl sm:text-4xl text-[#F5F4F0] mb-4 tracking-tight">
                   {current.title}
                 </h3>
@@ -200,17 +263,42 @@ export default function LusionProjects() {
                   </div>
                 </div>
 
-                <a
-                  href={`https://wa.me/919389463924?text=${encodeURIComponent(
-                    `Hi Kaushal & Akhilesh! I am interested in the ${current.title} (${current.niche}) prototype architecture for my business.`
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-sharp inline-flex items-center gap-2 px-6 py-3.5 rounded-none bg-[#F2F0E9] text-[#101112] font-display font-bold text-xs uppercase tracking-wider hover:bg-[#C5F36A]"
-                >
-                  <MessageCircle className="w-4 h-4 text-[#101112]" />
-                  <span>{current.cta}</span>
-                </a>
+                {current.liveUrl ? (
+                  <div className="flex flex-wrap items-center gap-3">
+                    <a
+                      href={current.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-sharp inline-flex items-center gap-2 px-6 py-3.5 rounded-none bg-[#C5F36A] text-[#101112] font-display font-bold text-xs uppercase tracking-wider hover:bg-[#b0dc56]"
+                    >
+                      <ExternalLink className="w-4 h-4 text-[#101112]" />
+                      <span>Visit Live Store (brandedsurplusmens.com) ↗</span>
+                    </a>
+                    <a
+                      href={`https://wa.me/919389463924?text=${encodeURIComponent(
+                        `Hi Kaushal & Akhilesh! I saw your client work on ${current.title} (${current.liveUrl}). I want to build a similar website for my business.`
+                      )}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-sharp inline-flex items-center gap-2 px-6 py-3.5 rounded-none bg-white/[0.08] border border-white/20 text-[#F5F4F0] font-display font-bold text-xs uppercase tracking-wider hover:bg-white/[0.15]"
+                    >
+                      <MessageCircle className="w-4 h-4 text-[#C5F36A]" />
+                      <span>Inquire Similar Store</span>
+                    </a>
+                  </div>
+                ) : (
+                  <a
+                    href={`https://wa.me/919389463924?text=${encodeURIComponent(
+                      `Hi Kaushal & Akhilesh! I am interested in the ${current.title} (${current.niche}) prototype architecture for my business.`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-sharp inline-flex items-center gap-2 px-6 py-3.5 rounded-none bg-[#F2F0E9] text-[#101112] font-display font-bold text-xs uppercase tracking-wider hover:bg-[#C5F36A]"
+                  >
+                    <MessageCircle className="w-4 h-4 text-[#101112]" />
+                    <span>{current.cta}</span>
+                  </a>
+                )}
               </div>
 
               <div className="lg:col-span-5">
@@ -245,8 +333,8 @@ export default function LusionProjects() {
                     </div>
 
                     <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
-                      <span>Google Maps Schema</span>
-                      <span className="text-[#C5F36A] font-mono text-[11px]">Sub-Second LCP</span>
+                      <span>{current.isLive ? "Live Domain Verified" : "Google Maps Schema"}</span>
+                      <span className="text-[#C5F36A] font-mono text-[11px]">{current.isLive ? "Active E-Com Store" : "Sub-Second LCP"}</span>
                     </div>
                   </div>
                 </div>

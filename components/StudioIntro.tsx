@@ -79,6 +79,51 @@ export default function StudioIntro() {
           ))}
         </div>
 
+        {/* QBIRO Meaning & Manifesto Card */}
+        <div className="mb-16 p-8 sm:p-10 rounded-none bg-[#141618] border border-white/15 relative overflow-hidden">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-white/10 mb-8">
+            <div>
+              <div className="flex items-center gap-2 mb-2">
+                <span className="px-2 py-0.5 rounded-none bg-[#C5F36A] text-[#101112] font-mono font-bold text-[10px] uppercase tracking-wider">
+                  Brand Philosophy
+                </span>
+                <span className="font-mono text-xs text-[#A5A5A0]">What QBIRO Stands For</span>
+              </div>
+              <h3 className="font-display font-black text-2xl sm:text-3xl text-[#F5F4F0] tracking-tight">
+                Quality Business Innovation &amp; Reach Online
+              </h3>
+            </div>
+            <p className="font-serif italic text-sm sm:text-base text-[#C5F36A] max-w-xl border-l-2 border-[#C5F36A] pl-4 py-1 leading-relaxed">
+              &ldquo;QBIRO ka matlab hai Quality Business Innovation &amp; Reach Online. Hum local aur growing businesses ko ek modern website aur online pehchan dekar unki reach badhate hain.&rdquo;
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            {[
+              { letter: "Q", word: "Quality", desc: "World-class engineering, custom code & bespoke design standard" },
+              { letter: "B", word: "Business", desc: "Direct client acquisition, revenue focus & business growth" },
+              { letter: "I", word: "Innovation", desc: "Next.js 15, interactive Three.js & modern competitive advantage" },
+              { letter: "R", word: "Reach", desc: "Dominant Google Local SEO, Maps visibility & customer discovery" },
+              { letter: "O", word: "Online", desc: "24/7 owned digital authority and high-trust verified storefront" },
+            ].map((item, idx) => (
+              <div
+                key={idx}
+                className="p-4 rounded-none bg-white/[0.03] border border-white/10 hover:border-[#C5F36A]/50 fast-ease"
+              >
+                <div className="font-display font-black text-3xl text-[#C5F36A] mb-1">
+                  {item.letter}
+                </div>
+                <div className="font-display font-bold text-sm text-[#F5F4F0] mb-1">
+                  {item.word}
+                </div>
+                <div className="font-mono text-[11px] text-[#A5A5A0] leading-snug">
+                  {item.desc}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
         {/* Strategic Warm Ivory Editorial Panel for Visual Contrast */}
         <div className="p-8 sm:p-12 rounded-none bg-[#F2F0E9] text-[#101112] border border-[#101112]/20 shadow-2xl relative overflow-hidden">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-[#101112]/15 mb-8">
